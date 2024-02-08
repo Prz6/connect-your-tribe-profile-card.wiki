@@ -5,6 +5,8 @@ Onze nieuwe visite kaartje moet er compleet anders uitzien dan de oude dus ben i
 
 ### Breakdown schets
 
+Ik ben uitgekomen op deze schetsen.
+
 ![Profilecard dicht](https://github.com/Prz6/connect-your-tribe-profile-card/assets/144006618/16e1364e-5613-4557-ab7b-8ce139b69e6d)
 
 Dit is mijn schets van hoe me visite kaartje eruit ziet als je de pagina net opent en nog niks doet erop.
