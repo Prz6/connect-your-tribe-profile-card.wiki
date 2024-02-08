@@ -3,7 +3,7 @@
 Onze nieuwe visite kaartje moet er compleet anders uitzien dan de oude dus ben ik begonnen met ontwerpen schetsen en bedenken hoe ik de website eruit wil laten zien uiteindelijk. ik heb bedacht om een animated Visite kaartje te maken, dit houd in dat als je de pagina opent je een eerst een klein vakje ziet en als je met de muis er overeen gaat de balk uitbreid en je ook meer informatie te zien krijgt over mij.
 
 
-###Breakdown schets
+### Breakdown schets
 
 ![Profilecard dicht](https://github.com/Prz6/connect-your-tribe-profile-card/assets/144006618/16e1364e-5613-4557-ab7b-8ce139b69e6d)
 
