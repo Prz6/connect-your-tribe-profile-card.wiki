@@ -4,3 +4,11 @@ Onze nieuwe visite kaartje moet er compleet anders uitzien dan de oude dus ben i
 
 
 ###Breakdown schets
+
+![Profilecard dicht](https://github.com/Prz6/connect-your-tribe-profile-card/assets/144006618/16e1364e-5613-4557-ab7b-8ce139b69e6d)
+
+Dit is mijn schets van hoe me visite kaartje eruit ziet als je de pagina net opent en nog niks doet erop.
+
+![Profilecard open](https://github.com/Prz6/connect-your-tribe-profile-card/assets/144006618/85ef1877-5186-457b-88f9-5d84d0af4c5d)
+
+Dit is een schets van hoe het eruit ziet als je met je muis over de balk hovered, je krijgt meteen meer informatie te lezen over mij. er zijn ook buttons beneden die je doorsturen naar welke pagina je wilt, ik ga dit gebruiken voor om github profiel te linken op mijn visite kaart.
