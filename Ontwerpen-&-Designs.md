@@ -5,7 +5,7 @@ Onze nieuwe visite kaartje moet er compleet anders uitzien dan de oude dus ben i
 
 ### Breakdown schets
 
-Ik ben uitgekomen op deze schetsen.
+Hieronder is mijn ontwerp die ik heb geschetst.
 
 ![Profilecard dicht](https://github.com/Prz6/connect-your-tribe-profile-card/assets/144006618/16e1364e-5613-4557-ab7b-8ce139b69e6d)
 
